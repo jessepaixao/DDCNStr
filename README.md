@@ -17,8 +17,8 @@ Jessé Paixao<sup> 1 </sup>, Auriane Platzer<sup> 1 </sup>, Jonathan Rodriguez<s
 <p align="center">
 
 ## License
-This repository is released under the MIT license. See [LICENSE](LICENSE) for additional details.
+This repository is released under the GNU General Public License v3.0. See [LICENSE](LICENSE) for additional details.
 
 ## Contact
 Please feel free to contact us if you have any questions about the code. <br>
-Email: jesseag.paixao@fgmail.com
+Email: jesseag.paixao@gmail.com
